@@ -7,8 +7,13 @@ import {
   subirArchivo
 } from './commons.js';
 
-const rosterDataUrl = 'assets/data/rosters.json';
-const playerStatsUrl = 'assets/data/player-stats.json';
+// Keep this version in sync with the listas.js script URL in listas.html.
+const catalogVersion = new URL(import.meta.url).searchParams.get('v');
+const versionedCatalogUrl = url => catalogVersion
+  ? `${url}?v=${encodeURIComponent(catalogVersion)}`
+  : url;
+const rosterDataUrl = versionedCatalogUrl('assets/data/rosters.json');
+const playerStatsUrl = versionedCatalogUrl('assets/data/player-stats.json');
 const maxPlayers = 16;
 const defaultMaxSkillsPerPlayer = 2;
 const defaultSkillPrices = { primary: 20000, secondary: 40000, elite: 10000, secondSkill: 10000 };
