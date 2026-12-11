@@ -362,7 +362,7 @@
       },
       {
         "name": "Bret. Knight Catcher",
-        "cost": 85000,
+        "cost": 90000,
         "max": 2,
         "primary": [
           "G",
@@ -374,7 +374,8 @@
         "baseSkills": [
           "Agallas",
           "Atrapar",
-          "Nervios de acero"
+          "Nervios de acero",
+          "Atacar y huir"
         ]
       },
       {
@@ -397,7 +398,7 @@
       },
       {
         "name": "Grail Knight",
-        "cost": 95000,
+        "cost": 100000,
         "max": 2,
         "primary": [
           "G",
@@ -782,7 +783,7 @@
       },
       {
         "name": "Deathroller",
-        "cost": 170000,
+        "cost": 120000,
         "max": 1,
         "primary": [
           "F",
@@ -2306,11 +2307,11 @@
         "cost": 95000,
         "max": 2,
         "primary": [
-          "G",
           "F"
         ],
         "secondary": [
           "A",
+          "G",
           "T"
         ],
         "baseSkills": [

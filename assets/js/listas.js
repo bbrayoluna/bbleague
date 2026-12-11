@@ -69,7 +69,7 @@ const rosterExtraCatalog = [
   { id: 'assistant-coaches', name: 'Ayudantes del entrenador', group: 'Cuadro técnico', price: 10000, max: 6 },
   { id: 'fans', name: 'Hinchas', group: 'Cuadro técnico', price: 5000, max: 3 },
   { id: 'temporary-cheerleaders', name: 'Animadoras temporales', group: 'Incentivos', price: 5000, max: 5 },
-  { id: 'prayers-to-nuffle', name: 'Plegarias a Nuffle', group: 'Incentivos', price: 10000, max: 3 },
+  { id: 'prayers-to-nuffle', name: 'Plegarias a Nuffle', group: 'Incentivos', price: 25000, max: 3 },
   { id: 'part-time-assistants', name: 'Ayudantes a tiempo parcial', group: 'Incentivos', price: 20000, max: 5 },
   { id: 'team-mascot', name: 'Mascota del equipo', group: 'Incentivos', price: 25000, max: 1 },
   { id: 'weather-mage', name: 'Cambiaclimas', group: 'Incentivos', price: 25000, max: 1 },
